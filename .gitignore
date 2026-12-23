@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.py[cod]
+venv/
+.venv/
+.pytest_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Yerel veri
+*.db
+.env
+.secret_key
+app/static/uploads/
+
+# Test çıktıları
+tests_e2e/shots/
+
+# Editör
+.vscode/
+.idea/
